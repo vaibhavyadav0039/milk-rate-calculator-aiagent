@@ -1,0 +1,61 @@
+MILK QUALITY CHECK AI AGENT - DEMO SCRIPT (1:30 minutes)
+
+[INTRODUCTION - 15 seconds]
+"Hello! Today I'm demonstrating our Milk Quality Check AI Agent - a smart system that helps dairy farmers and cooperatives evaluate milk quality and calculate fair pricing using artificial intelligence."
+
+[SYSTEM OVERVIEW - 20 seconds]
+"This system uses 4 intelligent agents working together:
+1. Quality Analysis Agent - powered by Groq AI for smart remarks
+2. Grading Agent - assigns A, B, C, or Reject grades
+3. Pricing Agent - calculates realistic Indian market prices
+4. Report Generator - creates comprehensive reports
+
+The beauty is it only needs 3 simple inputs: Fat percentage, SNF percentage, and Farmer number."
+
+[LIVE DEMONSTRATION - 40 seconds]
+"Let me show you how it works. I'll enter sample data for Farmer F001:
+- Fat: 4.2% (excellent level)
+- SNF: 9.1% (high quality)
+- Farmer Number: F001
+
+[Click Run Analysis]
+
+Watch as our AI agents work together! The system instantly:
+- Analyzes the milk composition
+- Assigns Grade A (premium quality)
+- Calculates ₹42.55 per liter (realistic Indian pricing)
+- Generates AI-powered professional remarks using Groq LLM
+
+Notice the prominent price display - this is what farmers care about most!"
+
+[PRICING CALCULATOR DEMO - 20 seconds]
+"Here's a powerful feature - the Total Price Calculator. If this farmer has 500 liters to sell:
+[Adjust milk amount to 500]
+The system automatically calculates ₹21,275 total payment. This helps farmers understand their exact earnings instantly."
+
+[DIFFERENT QUALITY DEMO - 10 seconds]
+"Let me show lower quality milk:
+- Fat: 2.8%, SNF: 7.8%
+[Run Analysis]
+See how it assigns Grade C and reduces price to ₹30.80 per liter, with AI suggestions for improvement."
+
+[CONCLUSION - 5 seconds]
+"This AI-powered system revolutionizes milk procurement by providing instant, fair, and intelligent quality assessment. Perfect for dairy cooperatives and farmers across India!"
+
+---
+
+KEY FEATURES TO HIGHLIGHT:
+✓ AI-powered remarks using Groq LLM
+✓ Realistic Indian pricing (₹25-50/liter)
+✓ Simple 3-input interface
+✓ Instant total price calculation
+✓ Professional PDF reports
+✓ Multi-agent architecture
+✓ Grade-based pricing system
+
+TECHNICAL STACK:
+- Python + Streamlit
+- Groq AI for intelligent remarks
+- Rule-based grading system
+- Realistic pricing algorithms
+- PDF report generation

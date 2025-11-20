@@ -1,0 +1,7 @@
+streamlit
+matplotlib
+fpdf2
+pandas
+numpy
+groq
+python-dotenv
